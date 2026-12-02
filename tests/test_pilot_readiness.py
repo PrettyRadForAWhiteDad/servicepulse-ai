@@ -36,8 +36,10 @@ def test_required_data_files_have_expected_columns():
     tickets = pd.read_csv(ROOT / "data" / "service_tickets.csv")
     escalations = pd.read_csv(ROOT / "data" / "customer_escalations.csv")
     kpis = pd.read_csv(ROOT / "data" / "weekly_kpis.csv")
-    assert len(tickets) >= 75
+    assert len(tickets) == 252
+    ticket_ids = set(tickets["Ticket ID"].astype(str))
     assert len(escalations) >= 20
+    assert set(escalations["Related Ticket"].astype(str)).issubset(ticket_ids)
     assert len(kpis) >= 8
     assert "Ticket ID" in tickets.columns
     assert "Escalation ID" in escalations.columns
