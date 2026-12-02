@@ -1,0 +1,85 @@
+Ticket ID,Open Date,Close Date,Status,Customer,Service,Location,Category,Priority,Description,Resolution,SLA Target,SLA Actual,SLA Breached,Assigned Team
+1001,2026-09-21,2026-09-23,Closed,Northstar Retail,Order Fulfillment,Dallas,Inventory,P3,Inventory issue affecting order fulfillment operations.,Resolved by fulfillment ops.,8,65,Yes,Fulfillment Ops
+1002,2026-09-21,2026-09-25,Closed,Apex Manufacturing,Field Service,Chicago,Carrier,P1,Carrier issue affecting field service operations.,Resolved by tier 2 support.,12,94,Yes,Tier 2 Support
+1003,2026-09-21,2026-09-30,Closed,BlueWave Logistics,Cloud Hosting,Atlanta,System,P4,System issue affecting cloud hosting operations.,Resolved by network ops.,8,228,Yes,Network Ops
+1004,2026-09-21,2026-09-22,Closed,Summit Health,Network Operations,Seattle,Configuration,P2,Configuration issue affecting network operations operations.,Resolved by field response.,8,20,Yes,Field Response
+1005,2026-09-21,2026-09-25,Closed,Harbor Foods,Inventory Support,Boston,Network,P2,Network issue affecting inventory support operations.,Resolved by inventory control.,8,107,Yes,Inventory Control
+1006,2026-09-21,2026-09-30,Closed,Pioneer Energy,Customer Support,Dallas,Inventory,P4,Inventory issue affecting customer support operations.,Resolved by fulfillment ops.,48,217,Yes,Fulfillment Ops
+1007,2026-09-21,2026-09-26,Closed,Metro Financial,Order Fulfillment,Chicago,Inventory,P2,Inventory issue affecting order fulfillment operations.,Resolved by tier 2 support.,8,138,Yes,Tier 2 Support
+1008,2026-09-22,2026-09-29,Closed,Greenfield University,Field Service,Atlanta,Carrier,P2,Carrier issue affecting field service operations.,Resolved by network ops.,24,170,Yes,Network Ops
+1009,2026-09-22,2026-09-26,Closed,Atlas Telecom,Cloud Hosting,Seattle,System,P1,System issue affecting cloud hosting operations.,Resolved by field response.,24,93,Yes,Field Response
+1010,2026-09-22,2026-09-29,Closed,Crescent Hotels,Network Operations,Boston,Configuration,P3,Configuration issue affecting network operations operations.,Resolved by inventory control.,8,173,Yes,Inventory Control
+1011,2026-09-22,2026-09-27,Closed,Northstar Retail,Inventory Support,Dallas,Inventory,P4,Inventory issue affecting inventory support operations.,Resolved by fulfillment ops.,8,137,Yes,Fulfillment Ops
+1012,2026-09-22,2026-10-01,Closed,Apex Manufacturing,Customer Support,Chicago,Service Request,P1,Service Request issue affecting customer support operations.,Resolved by tier 2 support.,8,222,Yes,Tier 2 Support
+1013,2026-09-22,2026-10-01,Closed,BlueWave Logistics,Order Fulfillment,Atlanta,Inventory,P3,Inventory issue affecting order fulfillment operations.,Resolved by network ops.,24,230,Yes,Network Ops
+1014,2026-09-22,2026-09-26,Closed,Summit Health,Field Service,Seattle,Carrier,P2,Carrier issue affecting field service operations.,Resolved by field response.,8,91,Yes,Field Response
+1015,2026-09-23,2026-09-28,Closed,Harbor Foods,Cloud Hosting,Boston,Carrier,P1,Carrier issue affecting cloud hosting operations.,Resolved by inventory control.,8,121,Yes,Inventory Control
+1016,2026-09-23,2026-09-30,Closed,Pioneer Energy,Network Operations,Dallas,Inventory,P3,Inventory issue affecting network operations operations.,Resolved by fulfillment ops.,24,176,Yes,Fulfillment Ops
+1017,2026-09-23,2026-09-26,Closed,Metro Financial,Inventory Support,Chicago,Network,P2,Network issue affecting inventory support operations.,Resolved by tier 2 support.,24,77,Yes,Tier 2 Support
+1018,2026-09-23,2026-09-28,Closed,Greenfield University,Customer Support,Atlanta,Service Request,P2,Service Request issue affecting customer support operations.,Resolved by network ops.,8,133,Yes,Network Ops
+1019,2026-09-23,2026-10-02,Closed,Atlas Telecom,Order Fulfillment,Seattle,Inventory,P4,Inventory issue affecting order fulfillment operations.,Resolved by field response.,12,215,Yes,Field Response
+1020,2026-09-23,2026-09-30,Closed,Crescent Hotels,Field Service,Boston,Carrier,P2,Carrier issue affecting field service operations.,Resolved by inventory control.,24,182,Yes,Inventory Control
+1021,2026-09-23,2026-09-29,Closed,Northstar Retail,Cloud Hosting,Dallas,Inventory,P1,Inventory issue affecting cloud hosting operations.,Resolved by fulfillment ops.,8,145,Yes,Fulfillment Ops
+1022,2026-09-24,2026-09-30,Closed,Apex Manufacturing,Network Operations,Chicago,Carrier,P1,Carrier issue affecting network operations operations.,Resolved by tier 2 support.,48,146,Yes,Tier 2 Support
+1023,2026-09-24,2026-09-28,Closed,BlueWave Logistics,Inventory Support,Atlanta,Network,P4,Network issue affecting inventory support operations.,Resolved by network ops.,24,96,Yes,Network Ops
+1024,2026-09-24,2026-10-01,Closed,Summit Health,Customer Support,Seattle,Service Request,P3,Service Request issue affecting customer support operations.,Resolved by field response.,48,166,Yes,Field Response
+1025,2026-09-24,2026-09-27,Closed,Harbor Foods,Order Fulfillment,Boston,Inventory,P3,Inventory issue affecting order fulfillment operations.,Resolved by inventory control.,12,89,Yes,Inventory Control
+1026,2026-09-24,2026-10-01,Closed,Pioneer Energy,Field Service,Dallas,Inventory,P2,Inventory issue affecting field service operations.,Resolved by fulfillment ops.,48,173,Yes,Fulfillment Ops
+1027,2026-09-24,2026-09-27,Closed,Metro Financial,Cloud Hosting,Chicago,System,P1,System issue affecting cloud hosting operations.,Resolved by tier 2 support.,48,68,Yes,Tier 2 Support
+1028,2026-09-24,2026-09-26,Closed,Greenfield University,Network Operations,Atlanta,Configuration,P2,Configuration issue affecting network operations operations.,Resolved by network ops.,12,62,Yes,Network Ops
+1029,2026-09-25,2026-10-02,Closed,Atlas Telecom,Inventory Support,Seattle,Carrier,P4,Carrier issue affecting inventory support operations.,Resolved by field response.,8,174,Yes,Field Response
+1030,2026-09-25,2026-10-03,Closed,Crescent Hotels,Customer Support,Boston,Service Request,P1,Service Request issue affecting customer support operations.,Resolved by inventory control.,24,203,Yes,Inventory Control
+1031,2026-09-25,2026-09-27,Closed,Northstar Retail,Order Fulfillment,Dallas,Inventory,P3,Inventory issue affecting order fulfillment operations.,Resolved by fulfillment ops.,24,66,Yes,Fulfillment Ops
+1032,2026-09-25,2026-09-27,Closed,Apex Manufacturing,Field Service,Chicago,Carrier,P2,Carrier issue affecting field service operations.,Resolved by tier 2 support.,24,55,Yes,Tier 2 Support
+1033,2026-09-25,2026-10-03,Closed,BlueWave Logistics,Cloud Hosting,Atlanta,System,P3,System issue affecting cloud hosting operations.,Resolved by network ops.,8,209,Yes,Network Ops
+1034,2026-09-25,2026-10-04,Closed,Summit Health,Network Operations,Seattle,Configuration,P1,Configuration issue affecting network operations operations.,Resolved by field response.,12,226,Yes,Field Response
+1035,2026-09-25,2026-09-30,Closed,Harbor Foods,Inventory Support,Boston,Network,P3,Network issue affecting inventory support operations.,Resolved by inventory control.,12,118,Yes,Inventory Control
+1036,2026-09-26,2026-09-29,Closed,Pioneer Energy,Customer Support,Dallas,Inventory,P3,Inventory issue affecting customer support operations.,Resolved by fulfillment ops.,8,85,Yes,Fulfillment Ops
+1037,2026-09-26,2026-10-04,Closed,Metro Financial,Order Fulfillment,Chicago,Inventory,P3,Inventory issue affecting order fulfillment operations.,Resolved by tier 2 support.,8,189,Yes,Tier 2 Support
+1038,2026-09-26,2026-10-01,Closed,Greenfield University,Field Service,Atlanta,Carrier,P2,Carrier issue affecting field service operations.,Resolved by network ops.,12,115,Yes,Network Ops
+1039,2026-09-26,2026-09-28,Closed,Atlas Telecom,Cloud Hosting,Seattle,System,P4,System issue affecting cloud hosting operations.,Resolved by field response.,8,65,Yes,Field Response
+1040,2026-09-26,2026-09-28,Closed,Crescent Hotels,Network Operations,Boston,Configuration,P4,Configuration issue affecting network operations operations.,Resolved by inventory control.,12,46,Yes,Inventory Control
+1041,2026-09-26,2026-10-05,Closed,Northstar Retail,Inventory Support,Dallas,Inventory,P4,Inventory issue affecting inventory support operations.,Resolved by fulfillment ops.,12,218,Yes,Fulfillment Ops
+1042,2026-09-26,2026-09-30,Closed,Apex Manufacturing,Customer Support,Chicago,Service Request,P3,Service Request issue affecting customer support operations.,Resolved by tier 2 support.,12,112,Yes,Tier 2 Support
+1043,2026-09-27,2026-10-04,Closed,BlueWave Logistics,Order Fulfillment,Atlanta,Carrier,P4,Carrier issue affecting order fulfillment operations.,Resolved by network ops.,24,176,Yes,Network Ops
+1044,2026-09-27,2026-09-29,Closed,Summit Health,Field Service,Seattle,Carrier,P1,Carrier issue affecting field service operations.,Resolved by field response.,12,49,Yes,Field Response
+1045,2026-09-27,2026-10-03,Closed,Harbor Foods,Cloud Hosting,Boston,System,P2,System issue affecting cloud hosting operations.,Resolved by inventory control.,8,156,Yes,Inventory Control
+1046,2026-09-27,2026-10-01,Closed,Pioneer Energy,Network Operations,Dallas,Inventory,P1,Inventory issue affecting network operations operations.,Resolved by fulfillment ops.,8,92,Yes,Fulfillment Ops
+1047,2026-09-27,2026-10-01,Closed,Metro Financial,Inventory Support,Chicago,Network,P3,Network issue affecting inventory support operations.,Resolved by tier 2 support.,8,91,Yes,Tier 2 Support
+1048,2026-09-27,2026-09-29,Closed,Greenfield University,Customer Support,Atlanta,Service Request,P4,Service Request issue affecting customer support operations.,Resolved by network ops.,12,50,Yes,Network Ops
+1049,2026-09-27,2026-10-01,Closed,Atlas Telecom,Order Fulfillment,Seattle,Inventory,P4,Inventory issue affecting order fulfillment operations.,Resolved by field response.,12,113,Yes,Field Response
+1050,2026-09-28,2026-10-02,Closed,Crescent Hotels,Field Service,Boston,Carrier,P2,Carrier issue affecting field service operations.,Resolved by inventory control.,48,103,Yes,Inventory Control
+1051,2026-09-28,2026-09-30,Closed,Northstar Retail,Cloud Hosting,Dallas,Inventory,P4,Inventory issue affecting cloud hosting operations.,Resolved by fulfillment ops.,8,63,Yes,Fulfillment Ops
+1052,2026-09-28,2026-10-04,Closed,Apex Manufacturing,Network Operations,Chicago,Configuration,P4,Configuration issue affecting network operations operations.,Resolved by tier 2 support.,48,151,Yes,Tier 2 Support
+1053,2026-09-28,2026-09-29,Closed,BlueWave Logistics,Inventory Support,Atlanta,Network,P4,Network issue affecting inventory support operations.,Resolved by network ops.,8,19,Yes,Network Ops
+1054,2026-09-28,2026-10-04,Closed,Summit Health,Customer Support,Seattle,Service Request,P2,Service Request issue affecting customer support operations.,Resolved by field response.,8,145,Yes,Field Response
+1055,2026-09-28,2026-10-02,Closed,Harbor Foods,Order Fulfillment,Boston,Inventory,P4,Inventory issue affecting order fulfillment operations.,Resolved by inventory control.,48,94,Yes,Inventory Control
+1056,2026-09-28,2026-10-01,Closed,Pioneer Energy,Field Service,Dallas,Inventory,P2,Inventory issue affecting field service operations.,Resolved by fulfillment ops.,24,80,Yes,Fulfillment Ops
+1057,2026-09-29,2026-10-01,Closed,Metro Financial,Cloud Hosting,Chicago,Carrier,P1,Carrier issue affecting cloud hosting operations.,Resolved by tier 2 support.,48,59,Yes,Tier 2 Support
+1058,2026-09-29,2026-09-30,Closed,Greenfield University,Network Operations,Atlanta,Configuration,P2,Configuration issue affecting network operations operations.,Resolved by network ops.,8,20,Yes,Network Ops
+1059,2026-09-29,2026-10-02,Closed,Atlas Telecom,Inventory Support,Seattle,Network,P4,Network issue affecting inventory support operations.,Resolved by field response.,48,81,Yes,Field Response
+1060,2026-09-29,2026-10-03,Closed,Crescent Hotels,Customer Support,Boston,Service Request,P2,Service Request issue affecting customer support operations.,Resolved by inventory control.,48,91,Yes,Inventory Control
+1061,2026-09-29,2026-10-06,Closed,Northstar Retail,Order Fulfillment,Dallas,Inventory,P3,Inventory issue affecting order fulfillment operations.,Resolved by fulfillment ops.,8,186,No,Fulfillment Ops
+1062,2026-09-29,2026-10-07,Closed,Apex Manufacturing,Field Service,Chicago,Carrier,P4,Carrier issue affecting field service operations.,Resolved by tier 2 support.,24,211,Yes,Tier 2 Support
+1063,2026-09-29,2026-10-02,Closed,BlueWave Logistics,Cloud Hosting,Atlanta,System,P2,System issue affecting cloud hosting operations.,Resolved by network ops.,12,87,Yes,Network Ops
+1064,2026-09-30,2026-10-01,Closed,Summit Health,Network Operations,Seattle,Carrier,P3,Carrier issue affecting network operations operations.,Resolved by field response.,8,53,No,Field Response
+1065,2026-09-30,2026-10-01,Closed,Harbor Foods,Inventory Support,Boston,Network,P4,Network issue affecting inventory support operations.,Resolved by inventory control.,8,48,Yes,Inventory Control
+1066,2026-09-30,2026-10-09,Closed,Pioneer Energy,Customer Support,Dallas,Inventory,P1,Inventory issue affecting customer support operations.,Resolved by fulfillment ops.,12,223,Yes,Fulfillment Ops
+1067,2026-09-30,2026-10-03,Closed,Metro Financial,Order Fulfillment,Chicago,Inventory,P1,Inventory issue affecting order fulfillment operations.,Resolved by tier 2 support.,8,97,No,Tier 2 Support
+1068,2026-09-30,2026-10-04,Closed,Greenfield University,Field Service,Atlanta,Carrier,P2,Carrier issue affecting field service operations.,Resolved by network ops.,48,105,Yes,Network Ops
+1069,2026-09-30,,Pending,Atlas Telecom,Cloud Hosting,Seattle,System,P3,System issue affecting cloud hosting operations.,,8,43,Yes,Field Response
+1070,2026-09-30,,Open,Crescent Hotels,Network Operations,Boston,Configuration,P3,Configuration issue affecting network operations operations.,,24,133,No,Inventory Control
+1071,2026-10-01,,Open,Northstar Retail,Inventory Support,Dallas,Inventory,P3,Inventory issue affecting inventory support operations.,,24,188,Yes,Fulfillment Ops
+1072,2026-10-01,,Open,Apex Manufacturing,Customer Support,Chicago,Service Request,P1,Service Request issue affecting customer support operations.,,48,73,Yes,Tier 2 Support
+1073,2026-10-01,,Pending,BlueWave Logistics,Order Fulfillment,Atlanta,Inventory,P3,Inventory issue affecting order fulfillment operations.,,12,70,No,Network Ops
+1074,2026-10-01,,In Progress,Summit Health,Field Service,Seattle,Carrier,P3,Carrier issue affecting field service operations.,,8,85,Yes,Field Response
+1075,2026-10-01,,Open,Harbor Foods,Cloud Hosting,Boston,System,P3,System issue affecting cloud hosting operations.,,48,143,Yes,Inventory Control
+1076,2026-10-01,,Open,Pioneer Energy,Network Operations,Dallas,Inventory,P1,Inventory issue affecting network operations operations.,,24,243,No,Fulfillment Ops
+1077,2026-10-01,,In Progress,Metro Financial,Inventory Support,Chicago,Network,P2,Network issue affecting inventory support operations.,,8,81,Yes,Tier 2 Support
+1078,2026-10-02,,In Progress,Greenfield University,Customer Support,Atlanta,Carrier,P3,Carrier issue affecting customer support operations.,,12,148,Yes,Network Ops
+1079,2026-10-02,,Pending,Atlas Telecom,Order Fulfillment,Seattle,Inventory,P4,Inventory issue affecting order fulfillment operations.,,24,118,No,Field Response
+1080,2026-10-02,,Open,Crescent Hotels,Field Service,Boston,Carrier,P4,Carrier issue affecting field service operations.,,8,146,Yes,Inventory Control
+1081,2026-10-02,,Open,Northstar Retail,Cloud Hosting,Dallas,Inventory,P2,Inventory issue affecting cloud hosting operations.,,8,136,Yes,Fulfillment Ops
+1082,2026-10-02,,Open,Apex Manufacturing,Network Operations,Chicago,Configuration,P4,Configuration issue affecting network operations operations.,,48,143,No,Tier 2 Support
+1083,2026-10-02,,Open,BlueWave Logistics,Inventory Support,Atlanta,Network,P2,Network issue affecting inventory support operations.,,8,224,Yes,Network Ops
+1084,2026-10-02,,Open,Summit Health,Customer Support,Seattle,Service Request,P2,Service Request issue affecting customer support operations.,,24,240,Yes,Field Response

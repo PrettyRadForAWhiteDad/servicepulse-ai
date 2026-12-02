@@ -1,0 +1,25 @@
+Escalation ID,Customer,Date,Related Ticket,Severity,Issue,Customer Impact,Status,Required Response
+ESC-001,Northstar Retail,2026-10-19,1001,Low,Backlog impacting promised delivery,Delayed delivery or service response,Under Review,Document owner and next response milestone under the customer escalation SOP.
+ESC-002,Summit Health,2026-10-19,1004,Low,Repeated fulfillment delay,Reduced service visibility,Open,Document owner and next response milestone under the customer escalation SOP.
+ESC-003,Metro Financial,2026-10-19,1007,High,Backlog impacting promised delivery,Delayed delivery or service response,Under Review,Document owner and next response milestone under the customer escalation SOP.
+ESC-004,Crescent Hotels,2026-10-20,1010,Low,Response time concern,Operational disruption reported,Open,Document owner and next response milestone under the customer escalation SOP.
+ESC-005,BlueWave Logistics,2026-10-20,1013,Medium,Backlog impacting promised delivery,Increased manual coordination,Open,Document owner and next response milestone under the customer escalation SOP.
+ESC-006,Pioneer Energy,2026-10-20,1016,High,Backlog impacting promised delivery,Reduced service visibility,Under Review,Document owner and next response milestone under the customer escalation SOP.
+ESC-007,Atlas Telecom,2026-10-21,1019,Medium,Service interruption,Operational disruption reported,Monitoring,Document owner and next response milestone under the customer escalation SOP.
+ESC-008,Apex Manufacturing,2026-10-21,1022,Medium,Recurring inventory exception,Delayed delivery or service response,Under Review,Document owner and next response milestone under the customer escalation SOP.
+ESC-009,Harbor Foods,2026-10-21,1025,Medium,Backlog impacting promised delivery,Increased manual coordination,Under Review,Document owner and next response milestone under the customer escalation SOP.
+ESC-010,Greenfield University,2026-10-22,1028,High,Service interruption,Operational disruption reported,Open,Document owner and next response milestone under the customer escalation SOP.
+ESC-011,Northstar Retail,2026-10-22,1031,Medium,Backlog impacting promised delivery,Increased manual coordination,Under Review,Document owner and next response milestone under the customer escalation SOP.
+ESC-012,Summit Health,2026-10-22,1034,Low,Repeated fulfillment delay,Reduced service visibility,Under Review,Document owner and next response milestone under the customer escalation SOP.
+ESC-013,Metro Financial,2026-10-23,1037,High,Response time concern,Increased manual coordination,Monitoring,Document owner and next response milestone under the customer escalation SOP.
+ESC-014,Crescent Hotels,2026-10-23,1040,Low,Repeated fulfillment delay,Delayed delivery or service response,Under Review,Document owner and next response milestone under the customer escalation SOP.
+ESC-015,BlueWave Logistics,2026-10-23,1043,Medium,Response time concern,Reduced service visibility,Open,Document owner and next response milestone under the customer escalation SOP.
+ESC-016,Pioneer Energy,2026-10-24,1046,Medium,Response time concern,Increased manual coordination,Under Review,Document owner and next response milestone under the customer escalation SOP.
+ESC-017,Atlas Telecom,2026-10-24,1049,Low,Recurring inventory exception,Delayed delivery or service response,Under Review,Document owner and next response milestone under the customer escalation SOP.
+ESC-018,Apex Manufacturing,2026-10-24,1052,Medium,Service interruption,Delayed delivery or service response,Monitoring,Document owner and next response milestone under the customer escalation SOP.
+ESC-019,Harbor Foods,2026-10-25,1055,High,Recurring inventory exception,Delayed delivery or service response,Open,Document owner and next response milestone under the customer escalation SOP.
+ESC-020,Greenfield University,2026-10-25,1058,Medium,Service interruption,Increased manual coordination,Open,Document owner and next response milestone under the customer escalation SOP.
+ESC-021,Northstar Retail,2026-10-25,1061,Medium,Service interruption,Reduced service visibility,Open,Document owner and next response milestone under the customer escalation SOP.
+ESC-022,Summit Health,2026-10-26,1064,High,Repeated fulfillment delay,Reduced service visibility,Open,Document owner and next response milestone under the customer escalation SOP.
+ESC-023,Metro Financial,2026-10-26,1067,Low,Recurring inventory exception,Reduced service visibility,Open,Document owner and next response milestone under the customer escalation SOP.
+ESC-024,Crescent Hotels,2026-10-26,1070,Low,Service interruption,Operational disruption reported,Open,Document owner and next response milestone under the customer escalation SOP.
